@@ -1,0 +1,336 @@
+{
+ "updated": "2026-12-12T08:33:32+01:00",
+ "market_open": false,
+ "quote": "USD",
+ "usd_eur": 0.9266981744045965,
+ "strategy": "Cali: Compra i cali: RSI(3) sotto 10, vende quando la chiusura torna sopra la media di 5 giorni · Trend: Segue il trend: investito quando la chiusura è sopra la media di 200 giorni",
+ "start": 2000.0,
+ "equity": 1943.7991,
+ "cash": 1471.3623,
+ "invested": 472.4368,
+ "cost": 485.1304,
+ "pnl": -56.2009,
+ "pnl_pct": -2.81,
+ "n_pos": 1,
+ "peak": 2000.24,
+ "drawdown_pct": 2.82,
+ "expected_max_drawdown_pct": 20,
+ "motors": [
+  {
+   "name": "cali",
+   "label": "Cali",
+   "markets": [
+    "S&P 500",
+    "Nasdaq 100"
+   ],
+   "strategy": "Compra i cali: RSI(3) sotto 10, vende quando la chiusura torna sopra la media di 5 giorni",
+   "start": 1000.0,
+   "equity": 956.5323,
+   "pnl": -43.4677,
+   "pnl_pct": -4.3468,
+   "n_pos": 1
+  },
+  {
+   "name": "trend",
+   "label": "Trend",
+   "markets": [
+    "S&P 500",
+    "Nasdaq 100",
+    "Italia"
+   ],
+   "strategy": "Segue il trend: investito quando la chiusura è sopra la media di 200 giorni",
+   "start": 1000.0,
+   "equity": 987.2668,
+   "pnl": -12.7332,
+   "pnl_pct": -1.2733,
+   "n_pos": 0
+  }
+ ],
+ "markets": [
+  {
+   "symbol": "SPY/USD",
+   "name": "S&P 500",
+   "price": 705.29,
+   "action": "HOLD",
+   "reason": "Cali: In posizione: chiusura (705.29) ancora sotto la media di 5 giorni (715.81), si aspetta il rimbalzo.  Trend: Chiusura (705.29) sotto la media di 200 giorni (735.34): trend ribassista, resta fuori.",
+   "position": {
+    "qty": 0.669847582219097,
+    "short": false,
+    "entry_price": 724.24,
+    "value": 472.4368012633069,
+    "pnl": -12.69361168305192,
+    "pnl_pct": -2.6165359549320732
+   },
+   "motors": [
+    {
+     "label": "Cali",
+     "action": "HOLD",
+     "reason": "In posizione: chiusura (705.29) ancora sotto la media di 5 giorni (715.81), si aspetta il rimbalzo.",
+     "in_position": true
+    },
+    {
+     "label": "Trend",
+     "action": "HOLD",
+     "reason": "Chiusura (705.29) sotto la media di 200 giorni (735.34): trend ribassista, resta fuori.",
+     "in_position": false
+    }
+   ]
+  },
+  {
+   "symbol": "QQQ/USD",
+   "name": "Nasdaq 100",
+   "price": 640.57,
+   "action": "HOLD",
+   "reason": "Cali: RSI(3)=36.1 non sotto 10: nessun calo da comprare.  Trend: Chiusura (640.57) sotto la media di 200 giorni (686.11): trend ribassista, resta fuori.",
+   "position": null,
+   "motors": [
+    {
+     "label": "Cali",
+     "action": "HOLD",
+     "reason": "RSI(3)=36.1 non sotto 10: nessun calo da comprare.",
+     "in_position": false
+    },
+    {
+     "label": "Trend",
+     "action": "HOLD",
+     "reason": "Chiusura (640.57) sotto la media di 200 giorni (686.11): trend ribassista, resta fuori.",
+     "in_position": false
+    }
+   ]
+  },
+  {
+   "symbol": "EWI/USD",
+   "name": "Italia",
+   "price": 54.53,
+   "action": "HOLD",
+   "reason": "Trend: Chiusura (54.53) sotto la media di 200 giorni (58.19): trend ribassista, resta fuori.",
+   "position": null,
+   "motors": [
+    {
+     "label": "Trend",
+     "action": "HOLD",
+     "reason": "Chiusura (54.53) sotto la media di 200 giorni (58.19): trend ribassista, resta fuori.",
+     "in_position": false
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "time": "2026-11-16T18:36:15+00:00",
+   "symbol": "EWI/USD",
+   "side": "BUY",
+   "qty": 5.7388806685,
+   "price": 57.445,
+   "fee": 0.33,
+   "value": 329.67,
+   "motor": "Cali"
+  },
+  {
+   "time": "2026-11-17T15:23:56+00:00",
+   "symbol": "SPY/USD",
+   "side": "BUY",
+   "qty": 0.4468208984,
+   "price": 737.09,
+   "fee": 0.09883381,
+   "value": 329.35,
+   "motor": "Cali"
+  },
+  {
+   "time": "2026-11-17T15:23:56+00:00",
+   "symbol": "QQQ/USD",
+   "side": "BUY",
+   "qty": 0.4991924578,
+   "price": 659.76,
+   "fee": 0.09883381,
+   "value": 329.35,
+   "motor": "Cali"
+  },
+  {
+   "time": "2026-11-17T15:23:56+00:00",
+   "symbol": "SPY/USD",
+   "side": "BUY",
+   "qty": 0.4475722096,
+   "price": 737.09,
+   "fee": 0.099,
+   "value": 329.9,
+   "motor": "Trend"
+  },
+  {
+   "time": "2026-11-19T20:22:31+00:00",
+   "symbol": "SPY/USD",
+   "side": "SELL",
+   "qty": 0.4475722096,
+   "price": 716.78,
+   "fee": 0.09624324,
+   "value": 320.81,
+   "motor": "Trend"
+  },
+  {
+   "time": "2026-11-24T17:24:40+00:00",
+   "symbol": "SPY/USD",
+   "side": "SELL",
+   "qty": 0.4468208984,
+   "price": 718.06,
+   "fee": 0.09625326,
+   "value": 320.84,
+   "motor": "Cali"
+  },
+  {
+   "time": "2026-11-24T17:24:40+00:00",
+   "symbol": "QQQ/USD",
+   "side": "SELL",
+   "qty": 0.4991924578,
+   "price": 637.58,
+   "fee": 0.09548254,
+   "value": 318.28,
+   "motor": "Cali"
+  },
+  {
+   "time": "2026-12-04T16:48:56+00:00",
+   "symbol": "SPY/USD",
+   "side": "BUY",
+   "qty": 0.4467926041,
+   "price": 731.52,
+   "fee": 0.09808074,
+   "value": 326.84,
+   "motor": "Trend"
+  },
+  {
+   "time": "2026-12-07T14:57:55+00:00",
+   "symbol": "SPY/USD",
+   "side": "BUY",
+   "qty": 0.6698475822,
+   "price": 724.24,
+   "fee": 0.1455828,
+   "value": 485.13,
+   "motor": "Cali"
+  },
+  {
+   "time": "2026-12-07T14:57:55+00:00",
+   "symbol": "SPY/USD",
+   "side": "SELL",
+   "qty": 0.4467926041,
+   "price": 724.24,
+   "fee": 0.09707552,
+   "value": 323.59,
+   "motor": "Trend"
+  },
+  {
+   "time": "2026-12-08T16:28:28+00:00",
+   "symbol": "EWI/USD",
+   "side": "SELL",
+   "qty": 5.7388806685,
+   "price": 55.7,
+   "fee": 0.31965565,
+   "value": 319.66,
+   "motor": "Cali"
+  }
+ ],
+ "history": [
+  {
+   "time": "2026-11-16T20:12:45+00:00",
+   "equity": 2000.24
+  },
+  {
+   "time": "2026-11-17T21:38:43+00:00",
+   "equity": 1991.2
+  },
+  {
+   "time": "2026-11-18T21:16:55+00:00",
+   "equity": 1984.39
+  },
+  {
+   "time": "2026-11-19T20:22:31+00:00",
+   "equity": 1962.63
+  },
+  {
+   "time": "2026-11-21T01:17:45+00:00",
+   "equity": 1923.1
+  },
+  {
+   "time": "2026-11-21T22:58:57+00:00",
+   "equity": 1923.1
+  },
+  {
+   "time": "2026-11-23T00:08:27+00:00",
+   "equity": 1923.1
+  },
+  {
+   "time": "2026-11-23T21:06:40+00:00",
+   "equity": 1965.42
+  },
+  {
+   "time": "2026-11-25T02:10:07+00:00",
+   "equity": 1955.41
+  },
+  {
+   "time": "2026-11-25T22:19:20+00:00",
+   "equity": 1953.74
+  },
+  {
+   "time": "2026-11-26T23:39:38+00:00",
+   "equity": 1953.74
+  },
+  {
+   "time": "2026-11-27T20:18:15+00:00",
+   "equity": 1960.98
+  },
+  {
+   "time": "2026-11-29T00:21:50+00:00",
+   "equity": 1960.98
+  },
+  {
+   "time": "2026-11-29T23:54:29+00:00",
+   "equity": 1960.98
+  },
+  {
+   "time": "2026-11-30T21:06:00+00:00",
+   "equity": 1958.82
+  },
+  {
+   "time": "2026-12-02T08:40:17+00:00",
+   "equity": 1961.26
+  },
+  {
+   "time": "2026-12-03T11:11:08+00:00",
+   "equity": 1964.19
+  },
+  {
+   "time": "2026-12-04T07:42:08+00:00",
+   "equity": 1960.34
+  },
+  {
+   "time": "2026-12-04T23:44:20+00:00",
+   "equity": 1957.11
+  },
+  {
+   "time": "2026-12-05T22:59:42+00:00",
+   "equity": 1957.11
+  },
+  {
+   "time": "2026-12-06T21:43:46+00:00",
+   "equity": 1957.11
+  },
+  {
+   "time": "2026-12-08T04:10:49+00:00",
+   "equity": 1956.17
+  },
+  {
+   "time": "2026-12-09T02:25:11+00:00",
+   "equity": 1956.58
+  },
+  {
+   "time": "2026-12-10T06:41:57+00:00",
+   "equity": 1956.84
+  },
+  {
+   "time": "2026-12-10T23:55:25+00:00",
+   "equity": 1942.6
+  },
+  {
+   "time": "2026-12-12T07:33:32+00:00",
+   "equity": 1943.8
+  }
+ ]
+}
